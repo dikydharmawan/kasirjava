@@ -1,27 +1,24 @@
 class Menu {
-    // Variabel/Atribut
+    //variabel/Attribute
     String nama;
     double harga;
-    String kategori; // "Makanan" atau "Minuman"
+    String kategori; //makanan/minuman
 
-    /**
-     * Constructor untuk membuat object Menu baru.
-     */
+
+//constructor
     public Menu(String nama, double harga, String kategori) {
         this.nama = nama;
         this.harga = harga;
         this.kategori = kategori;
     }
 
-    // Method (getter) untuk mengambil data
+//method
     public String getNama() {
         return nama;
     }
-
     public double getHarga() {
         return harga;
     }
-
     public String getKategori() {
         return kategori;
     }
